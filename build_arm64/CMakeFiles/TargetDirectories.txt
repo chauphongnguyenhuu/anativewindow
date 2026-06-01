@@ -1,0 +1,4 @@
+/home/cphong/my-native-app/build_arm64/CMakeFiles/native_app_glue.dir
+/home/cphong/my-native-app/build_arm64/CMakeFiles/native_app.dir
+/home/cphong/my-native-app/build_arm64/CMakeFiles/edit_cache.dir
+/home/cphong/my-native-app/build_arm64/CMakeFiles/rebuild_cache.dir
